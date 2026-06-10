@@ -1,0 +1,13 @@
+{
+  "restaurant": {
+    "title": "Grand Hotel",
+    "description": "A Kochi classic since 1963, Grand Hotel on MG Road is famous for its traditional Kerala fish curry meals and karimeen pollichathu. A beloved old-school dining spot known for authentic non-veg meals and biryani.",
+    "logo": "",
+    "cuisines": ["Kerala", "Seafood", "South Indian"],
+    "phone": "+914842382061",
+    "instagramUrl": "",
+    "mapUrl": "https://maps.google.com/?q=Grand+Hotel+MG+Road+Kochi",
+    "distanceFromBusStand": "1.2 km",
+    "rating": "4.3"
+  }
+}

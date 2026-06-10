@@ -1,0 +1,13 @@
+{
+  "restaurant": {
+    "title": "Fort House Restaurant",
+    "description": "A waterfront heritage restaurant in Fort Kochi offering stunning views of the harbour along with delicious Indian seafood and Asian cuisine. Known for its serene ambience and fresh catch preparations.",
+    "logo": "",
+    "cuisines": ["Indian", "Seafood", "Asian"],
+    "phone": "+914842217103",
+    "instagramUrl": "",
+    "mapUrl": "https://maps.google.com/?q=Fort+House+Restaurant+Fort+Kochi",
+    "distanceFromBusStand": "10 km",
+    "rating": "4.5"
+  }
+}

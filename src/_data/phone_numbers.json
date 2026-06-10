@@ -1,0 +1,96 @@
+[
+  {
+    "category": "Emergency",
+    "contacts": [
+      { "name": "Police", "number": "100" },
+      { "name": "Fire & Rescue", "number": "101" },
+      { "name": "Ambulance", "number": "108" },
+      { "name": "Women Helpline", "number": "1091" },
+      { "name": "Child Helpline", "number": "1098" },
+      { "name": "National Emergency Hotline", "number": "112" },
+      { "name": "Disaster Management", "number": "1077" },
+      { "name": "District Control Room", "number": "0484 2422200" }
+    ]
+  },
+  {
+    "category": "Hospitals",
+    "contacts": [
+      { "name": "Amrita Institute of Medical Sciences", "number": "0484 2802000" },
+      { "name": "Ernakulam Medical Centre (EMC)", "number": "0484 2807101" },
+      { "name": "Ernakulam General Hospital", "number": "0484 2352132" },
+      { "name": "Cochin Hospital", "number": "0484 2378980" },
+      { "name": "Cochin Port Hospital", "number": "0484 2666403" },
+      { "name": "City Hospital", "number": "0484 2361809" },
+      { "name": "Indira Gandhi Co-operative Hospital", "number": "0484 2314110" },
+      { "name": "Gautham Hospital", "number": "0484 2210510" },
+      { "name": "Dr. E.T. Kuriakose Eye Hospital", "number": "0484 2376442" },
+      { "name": "KPM Eye Hospital", "number": "0484 2478052" },
+      { "name": "Gyno Speciality Hospital", "number": "0484 2475031" }
+    ]
+  },
+  {
+    "category": "Blood Banks",
+    "contacts": [
+      { "name": "Lakeshore Hospital Blood Bank", "number": "0484 2701032" },
+      { "name": "Ernakulam General Hospital Blood Bank", "number": "0484 2353456" },
+      { "name": "Amrita Institute Blood Bank", "number": "0484 2802000" },
+      { "name": "IMA Voluntary Blood Bank, T.D. Road", "number": "0484 2394098" },
+      { "name": "Lise Hospital Blood Bank, Kaloor", "number": "0484 2345678" },
+      { "name": "PVS Memorial Hospital Blood Bank", "number": "0484 2348901" }
+    ]
+  },
+  {
+    "category": "Police & Safety",
+    "contacts": [
+      { "name": "City Police Control Room", "number": "0484 2364567" },
+      { "name": "Ernakulam Central Police Station", "number": "0484 2394100" },
+      { "name": "Kochi Traffic Police", "number": "0484 2361234" },
+      { "name": "Women Police Station", "number": "0484 2381135" },
+      { "name": "Cyber Crime Cell", "number": "0484 2394068" },
+      { "name": "Coastal Police", "number": "0484 2215011" }
+    ]
+  },
+  {
+    "category": "Public Services",
+    "contacts": [
+      { "name": "Kochi Municipal Corporation", "number": "0484 2368100" },
+      { "name": "District Collector Office", "number": "0484 2422233" },
+      { "name": "KSEB Ernakulam", "number": "0484 2371500" },
+      { "name": "KWA Kochi", "number": "0484 2371450" },
+      { "name": "General Post Office Kochi", "number": "0484 2666432" },
+      { "name": "KSRTC Ernakulam", "number": "0484 2374633" },
+      { "name": "Cochin International Airport (COK)", "number": "0484 2610115" },
+      { "name": "Ernakulam Junction Railway Enquiry", "number": "139" }
+    ]
+  },
+  {
+    "category": "Banks",
+    "contacts": [
+      { "name": "SBI Ernakulam Main Branch", "number": "0484 2371920" },
+      { "name": "Federal Bank Head Office", "number": "0484 2595100" },
+      { "name": "South Indian Bank Head Office", "number": "0484 2365501" },
+      { "name": "HDFC Bank Ernakulam", "number": "0484 2382000" },
+      { "name": "Axis Bank Ernakulam", "number": "0484 2396000" },
+      { "name": "Canara Bank Ernakulam", "number": "0484 2366580" }
+    ]
+  },
+  {
+    "category": "Taxi & Transport",
+    "contacts": [
+      { "name": "Ernakulam Taxi Stand", "number": "0484 2355555" },
+      { "name": "City Taxi Service", "number": "9446000225" },
+      { "name": "Kochi Uber Support", "number": "1800 102 6868" },
+      { "name": "Ferry Services Kochi", "number": "0484 2666135" },
+      { "name": "Kochi Metro Enquiry", "number": "0484 2846700" }
+    ]
+  },
+  {
+    "category": "Petrol Pumps",
+    "contacts": [
+      { "name": "Bharat Petroleum, Kaloor", "number": "0484 2535220" },
+      { "name": "Indian Oil, Edappally", "number": "0484 2804220" },
+      { "name": "HP Petrol Pump, Palarivattom", "number": "0484 2343220" },
+      { "name": "BPCL, Vyttila", "number": "0484 2305220" }
+    ]
+  }
+]

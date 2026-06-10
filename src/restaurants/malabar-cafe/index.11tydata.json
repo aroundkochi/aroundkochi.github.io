@@ -1,0 +1,13 @@
+{
+  "restaurant": {
+    "title": "Malabar Cafe",
+    "description": "An elegant Kerala dining experience at the Grand Hyatt Kochi Bolgatty. Malabar Cafe is celebrated for its exceptional starters — shrimp cakes, beef patties — and flavourful mutton biryani, all in a refined yet welcoming setting.",
+    "logo": "",
+    "cuisines": ["Kerala", "Malabar", "Seafood"],
+    "phone": "+917593880505",
+    "instagramUrl": "https://www.instagram.com/grandhyattkochi/",
+    "mapUrl": "https://maps.google.com/?q=Malabar+Cafe+Grand+Hyatt+Kochi+Bolgatty",
+    "distanceFromBusStand": "6 km",
+    "rating": "4.7"
+  }
+}

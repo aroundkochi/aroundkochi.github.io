@@ -1,0 +1,129 @@
+---
+layout: layouts/base.njk
+title: Attractions
+description: Explore major viewpoints, parks, and historic sites.
+eleventyExcludeFromCollections: true
+permalink: '/attractions/'
+---
+
+<main class="mx-auto max-w-7xl px-4 py-8">
+  <!-- Hero -->
+  {% from "components/page-hero.njk" import pageHero %} {{ pageHero(title, description) }} {% set
+  categories = ["Nature", "Viewpoint", "Park", "Historical", "Religious"] %} {% set categoryIcons =
+  { "Nature": "🌿", "Viewpoint": "👁️", "Park": "🌳", "Historical": "🏛️", "Religious": "⛪" } %}
+
+  <!-- Mobile Category Strip (horizontal scroll) -->
+  <div class="lg:hidden -mx-4 px-4 mb-6 overflow-x-auto scrollbar-hide">
+    <nav class="flex gap-2 whitespace-nowrap pb-2">
+      {% for category in categories %} {% set catId = category | lower %}
+      <a
+        href="#{{ catId }}"
+        class="flex items-center gap-1.5 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 px-4 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 shadow-sm transition hover:border-theme-200 dark:hover:border-theme-700 hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-700 dark:hover:text-theme-300"
+      >
+        <span>{{ categoryIcons[category] }}</span>
+        <span>{{ category }}</span>
+      </a>
+      {% endfor %}
+    </nav>
+  </div>
+
+  <div class="flex gap-8">
+    <!-- Desktop Sidebar Navigation -->
+    <aside class="hidden lg:block w-64 shrink-0">
+      <nav class="sticky top-28 space-y-1">
+        <p
+          class="text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-3"
+        >
+          Categories
+        </p>
+        {% for category in categories %} {% set catId = category | lower %}
+        <a
+          href="#{{ catId }}"
+          class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-700 dark:hover:text-theme-300"
+        >
+          <span>{{ categoryIcons[category] }}</span>
+          <span>{{ category }}</span>
+        </a>
+        {% endfor %}
+      </nav>
+    </aside>
+
+    <!-- Content -->
+    <div class="flex-1 min-w-0">
+      {% for category in categories %} {% set catId = category | lower %}
+      <section id="{{ catId }}" class="mb-12 scroll-mt-28">
+        <h2
+          class="mb-6 text-2xl font-bold dark:text-gray-100 border-b border-gray-200 dark:border-gray-700 pb-2"
+        >
+          {{ categoryIcons[category] }} {{ category }}
+        </h2>
+
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3 grid-flow-row-dense">
+          {% for attraction in collections.attractions | sortByDistance %} {% if
+          attraction.data.categories and category in attraction.data.categories %}
+          <div
+            class="group rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 shadow-sm flex flex-col overflow-hidden {% if attraction.data.image %}row-span-2{% endif %}"
+          >
+            {% if attraction.data.image %}
+            <div class="aspect-video w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+              <img
+                src="{{attraction.url}}{{ attraction.data.image }}"
+                alt="{{ attraction.data.title }}"
+                class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+            </div>
+            {% endif %}
+
+            <div class="p-6 flex-grow flex flex-col justify-between">
+              <div>
+                <h3 class="text-xl font-bold mb-2 dark:text-gray-100">
+                  {{ attraction.data.title }}
+                </h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-6">
+                  {{ attraction.data.description or "" }}
+                </p>
+              </div>
+
+              <!-- Info Row -->
+              <div
+                class="grid grid-cols-3 items-center border-t border-gray-100 dark:border-gray-700 pt-4 mt-auto text-sm"
+              >
+                <!-- Distance -->
+                <span
+                  class="text-center font-medium text-theme-600 dark:text-theme-400"
+                  title="Distance from {{place}} Town"
+                >
+                  {{ attraction.data.distanceFromBusStand or "-" }}
+                </span>
+
+                <!-- Category Icon -->
+                <span class="flex justify-center text-gray-400 dark:text-gray-500">
+                  {% if category == "Nature" %} {% lucide "tree-pine", "h-5 w-5" %} {% elif category
+                  == "Viewpoint" %} {% lucide "binoculars", "h-5 w-5" %} {% elif category == "Park"
+                  %} {% lucide "sun", "h-5 w-5" %} {% elif category == "Historical" %} {% lucide
+                  "landmark", "h-5 w-5" %} {% elif category == "Religious" %} {% lucide "church",
+                  "h-5 w-5" %} {% endif %}
+                </span>
+
+                <!-- Navigate -->
+                <span class="flex justify-center">
+                  <a
+                    href="https://maps.google.com/?q={{ attraction.data.title | replace(' ', '+') }}+Kochi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="rounded-lg p-1.5 text-gray-400 dark:text-gray-500 transition hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-gray-300"
+                    title="Open in Maps"
+                  >
+                    {% lucide "map-pin", "h-5 w-5" %}
+                  </a>
+                </span>
+              </div>
+            </div>
+          </div>
+          {% endif %} {% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</main>

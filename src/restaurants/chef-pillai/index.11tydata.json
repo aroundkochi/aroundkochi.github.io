@@ -1,0 +1,13 @@
+{
+  "restaurant": {
+    "title": "Chef Pillai",
+    "description": "The flagship restaurant of celebrity chef Suresh Pillai at Le Meridien Kochi. Chef Pillai combines traditional Kerala favourites with inventive new creations, offering an elevated dining experience with dishes like bone marrow and fusion seafood.",
+    "logo": "",
+    "cuisines": ["Kerala", "South Indian", "Contemporary"],
+    "phone": "+918943850000",
+    "instagramUrl": "https://www.instagram.com/chefpillaikochi/",
+    "mapUrl": "https://maps.google.com/?q=Chef+Pillai+Le+Meridien+Kochi",
+    "distanceFromBusStand": "14 km",
+    "rating": "4.7"
+  }
+}

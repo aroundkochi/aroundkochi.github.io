@@ -1,0 +1,13 @@
+{
+  "restaurant": {
+    "title": "Dhe Puttu",
+    "description": "A unique restaurant in Edappally dedicated to Kerala's iconic dish — puttu. Dhe Puttu offers an incredible variety of puttu from traditional chemeen and mutton biryani puttu to innovative chocolate puttu. A must-visit for authentic local flavours.",
+    "logo": "",
+    "cuisines": ["Kerala", "Traditional", "Breakfast"],
+    "phone": "+918943342492",
+    "instagramUrl": "https://www.instagram.com/dheputtu/",
+    "mapUrl": "https://maps.google.com/?q=Dhe+Puttu+Edappally+Kochi",
+    "distanceFromBusStand": "8 km",
+    "rating": "4.6"
+  }
+}

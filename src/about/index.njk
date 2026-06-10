@@ -1,0 +1,547 @@
+---
+layout: layouts/base.njk
+title: About Kochi
+description: Discover Kochi - a historic city in Ernakulam district, Kerala, known for its natural harbour, cultural heritage, and vibrant community.
+permalink: '/about/'
+---
+
+<main class="mx-auto max-w-7xl px-4 py-8">
+  <!-- Hero -->
+
+  {% from "components/page-hero.njk" import pageHero %} {{ pageHero(title, description) }}
+
+  <!-- Overview Section -->
+  <section class="mx-auto max-w-4xl">
+    <div
+      class="rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 overflow-hidden shadow-sm"
+    >
+      <div
+        class="aspect-[21/9] w-full bg-gradient-to-br from-theme-100 to-blue-200 dark:from-theme-950 dark:to-blue-950 overflow-hidden"
+      >
+        <img
+          src="./kochi-city-view.jpg"
+          alt="Kochi city view"
+          class="h-full w-full object-cover"
+          onerror="this.style.display = 'none'"
+        />
+      </div>
+      <div class="p-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-gray-100">Welcome to Kochi</h2>
+        <p class="mt-4 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+          Kochi (also known as Cochin) is a vibrant city located in the Ernakulam district of
+          Kerala, India. Nestled on the southwest coast of India along the Arabian Sea, it is the
+          most populous district in Kerala and serves as the commercial and industrial capital of
+          the state. Kochi is renowned for its natural harbour, rich history shaped by trade with
+          the Portuguese, Dutch, and British, and a thriving economy that beautifully blends
+          tradition with modernity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Quick Facts Grid -->
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div
+        class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5 shadow-sm"
+      >
+        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+          District
+        </p>
+        <p class="mt-1 text-lg font-bold text-gray-900 dark:text-gray-100">Ernakulam</p>
+      </div>
+      <div
+        class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5 shadow-sm"
+      >
+        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+          Population
+        </p>
+        <p class="mt-1 text-lg font-bold text-gray-900 dark:text-gray-100">~6,00,000</p>
+      </div>
+      <div
+        class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5 shadow-sm"
+      >
+        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+          Elevation
+        </p>
+        <p class="mt-1 text-lg font-bold text-gray-900 dark:text-gray-100">Sea Level</p>
+      </div>
+      <div
+        class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5 shadow-sm"
+      >
+        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+          Area
+        </p>
+        <p class="mt-1 text-lg font-bold text-gray-900 dark:text-gray-100">94.88 km²</p>
+      </div>
+    </div>
+
+    <!-- Geography & Location -->
+    <div
+      class="mt-12 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "map-pin", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Geography
+        &amp; Location
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Kochi is located on the southwest coast of India at latitude 9°58’ N and longitude 76°14’ E,
+        along the Arabian Sea. The city sits on a series of islands and peninsulas connected by
+        bridges and ferry services. It is the headquarters of Ernakulam district, with the district
+        administration based at Kakkanad. The city is bounded by the Arabian Sea to the west, the
+        backwaters and lagoons to the east and south, and extensive mangrove forests along its
+        coastline.
+      </p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">District Area</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">2,407 km²</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Ernakulam District</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Coastline</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">46 km</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Arabian Sea</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Water Bodied Area</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">12,700 ha</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Backwaters &amp; Lagoons</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- History -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "scroll-text", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} History
+        &amp; Heritage
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        The name ‘Kochi’ is a combination of two terms—<em>Koch</em> and <em>Azhi</em>—meaning
+        “small river-mouth.” In 1405 AD, the provincial king of Perumbadappu moved his capital from
+        Mahodayapuram to Kochi, and the kingdom entered an era of unprecedented growth and
+        influence.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Portuguese traders arrived in Kochi and, taking advantage of the feud between the King of
+        Kochi and the Zamorin of Kozhikode, established trade relations. The king granted them
+        permission to open a warehouse, and Kochi’s maritime trade flourished. In 1663, with the
+        support of the Dutch, the king succeeded in driving out the Portuguese.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Of all the kings who ruled Kochi,
+        <strong class="text-gray-900 dark:text-gray-100">Sakthan Thampuran</strong>
+        (1790–1805) was the mightiest, and during his reign the kingdom expanded significantly. By
+        1800, the British took over the administration, and the kings paid tribute to the British.
+        In 1958, on April 1, the Ernakulam district was formally constituted by incorporating the
+        taluks of Kanayannoor, Kochi, Kunnathunadu, Aluva, and Paroor.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Kochi has also been home to a diverse array of communities. It is widely believed that
+        <strong class="text-gray-900 dark:text-gray-100">St. Thomas</strong> arrived at the
+        Kodungalloor Harbour in AD 52 and established seven churches. A Jewish town was set up in
+        Mattanchery between AD 1565 and AD 1601 by King Kesavarama Varma. The centuries-old mosques
+        in Mattanchery, Fort Kochi, and Edappally, along with Anglo-Indian, Jain, and Sikh
+        communities, reflect Kochi’s long tradition of religious harmony.
+      </p>
+    </div>
+
+    <!-- Culture & Demographics -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "users", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Culture &amp;
+        Community
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Kochi is a vibrant mosaic of cultures, with a harmonious mix of Hindu, Christian, and Muslim
+        communities. Hindus account for the largest community, followed by Christians and Muslims.
+        Small populations of Jains, Jews, and Sikhs also reside in Kochi, contributing to its
+        cosmopolitan character.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        One of the cultural distinctions of Kochi is the harmonious coexistence of people belonging
+        to different faiths—Christians, Jews, and Muslims have for long shared the legacy of Kochi
+        along with the majority Hindus. The Jewish population has been registering a steady decline
+        over the years as most have left for Israel. The district is also home to Anglo-Indians,
+        Jains, and Sikhs who have lived peacefully with a strong community spirit.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <span
+          class="rounded-full bg-theme-50 dark:bg-theme-900/30 px-4 py-2 text-sm font-medium text-theme-700 dark:text-theme-300"
+          >Malayalam</span
+        >
+        <span
+          class="rounded-full bg-theme-50 dark:bg-theme-900/30 px-4 py-2 text-sm font-medium text-theme-700 dark:text-theme-300"
+          >English</span
+        >
+        <span
+          class="rounded-full bg-theme-50 dark:bg-theme-900/30 px-4 py-2 text-sm font-medium text-theme-700 dark:text-theme-300"
+          >Hindi</span
+        >
+        <span
+          class="rounded-full bg-theme-50 dark:bg-theme-900/30 px-4 py-2 text-sm font-medium text-theme-700 dark:text-theme-300"
+          >Tamil</span
+        >
+      </div>
+    </div>
+
+    <!-- Demographics -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "bar-chart-3", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %}
+        Demographics
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        As per the latest census data for Ernakulam district, Kochi and its surrounding region have
+        the following demographic profile:
+      </p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Total Population</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">32,82,388</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">District</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Sex Ratio</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">1,024</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Females per 1,000 males</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Literacy Rate</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">97.05%</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Male: 95.95% / Female: 92.96%</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Per Capita Income</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">Rs.94,392</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">District average</p>
+        </div>
+      </div>
+      <div class="mt-4 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Forest Land</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">8,123 ha</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Mangrove forests: 465 km²</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Density</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">2,770/sq mi</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Population density</p>
+        </div>
+        <div class="rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">Climate</p>
+          <p class="text-xl font-bold text-theme-600 dark:text-theme-400">Tropical</p>
+          <p class="text-xs text-gray-400 dark:text-gray-500">Avg. rainfall: 3,099 mm/year</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Economy -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "shopping-bag", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Economy
+        &amp; Commerce
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Ernakulam is the industrial capital of Kerala, hosting large, medium, and small-scale
+        industries. Kochi’s economy is driven by:
+      </p>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        <div class="flex items-start gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <span class="mt-1 text-xl">🏭</span>
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Industry &amp; SEZ</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Cochin SEZ at Kakkanad, 42 companies, 10,000+ workers
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <span class="mt-1 text-xl">🏦</span>
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Banking &amp; Finance</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Cochin Stock Exchange (1978), Chamber of Commerce (1951)
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <span class="mt-1 text-xl">🍍</span>
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Agriculture</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Paddy, coconut, pineapple — biggest producer in Kerala
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4">
+          <span class="mt-1 text-xl">⚡</span>
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Energy</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Edamalayar dam (1987) &amp; Brahmapuram Thermal (1997)
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tourism -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "mountain", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Tourism &amp;
+        Landmarks
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Kochi and its surroundings offer a variety of attractions for history buffs, nature lovers,
+        and travellers alike:
+      </p>
+      <div class="mt-6 space-y-4">
+        <div class="flex items-start gap-4 border-b border-gray-100 dark:border-gray-700 pb-4">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-900/30 text-lg"
+            >🏛️</span
+          >
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Fort Kochi</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Historic area with colonial architecture, Dutch &amp; Portuguese influences.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 border-b border-gray-100 dark:border-gray-700 pb-4">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-900/30 text-lg"
+            >🕍</span
+          >
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">Mattanchery Jewish Town</p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Historic Jewish quarter with the Pardesi Synagogue (1568).
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 border-b border-gray-100 dark:border-gray-700 pb-4">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-900/30 text-lg"
+            >🌿</span
+          >
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">
+              Mangalavanam Bird Sanctuary
+            </p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              A protected bird sanctuary sheltering endangered species in the heart of the city.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <span
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-900/30 text-lg"
+            >⛵</span
+          >
+          <div>
+            <p class="font-semibold text-gray-900 dark:text-gray-100">
+              Kochi Backwaters &amp; Harbour
+            </p>
+            <p class="text-sm text-gray-500 dark:text-gray-400">
+              Natural harbour &amp; scenic backwater cruises through mangrove forests.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <a
+          href="/attractions/"
+          class="inline-flex items-center gap-2 rounded-xl bg-theme-600 dark:bg-theme-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-theme-700 dark:hover:bg-theme-600"
+        >
+          Explore All Attractions {% lucide "arrow-right", "h-4 w-4" %}
+        </a>
+      </div>
+    </div>
+
+    <!-- Transportation -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "bus", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Transportation
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Kochi is a major transportation hub with excellent connectivity by road, rail, water, and
+        air. The city is served by an extensive network of
+        <strong class="text-gray-900 dark:text-gray-100">KSRTC</strong> and private bus services,
+        with major terminals at Ernakulam and Kakkanad. The
+        <strong class="text-gray-900 dark:text-gray-100">Ernakulam Junction</strong> and
+        <strong class="text-gray-900 dark:text-gray-100">Ernakulam Town</strong> railway stations
+        connect Kochi to all major Indian cities. The Goshree and Varapuzha bridges have improved
+        road connectivity across the islands, while water transportation through ferries and
+        backwater cruises remains a popular attraction for tourists.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        <strong class="text-gray-900 dark:text-gray-100">Cochin International Airport</strong>
+        (COK) at Nedumbassery is one of the busiest airports in India, serving both domestic and
+        international flights. The
+        <strong class="text-gray-900 dark:text-gray-100">Kochi Port</strong> is a major maritime
+        gateway facilitating cargo and cruise ship traffic, contributing substantially to the
+        industrial growth of the region.
+      </p>
+      <div class="mt-6">
+        <a
+          href="/bus-timing/"
+          class="inline-flex items-center gap-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-5 py-3 text-sm font-semibold text-gray-700 dark:text-gray-300 transition hover:bg-gray-50 dark:hover:bg-gray-700"
+        >
+          View Bus Timings {% lucide "arrow-right", "h-4 w-4" %}
+        </a>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "graduation-cap", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %}
+        Education
+      </h2>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        Ernakulam district commands the distinction of housing some of the finest educational
+        institutions in Kerala. The district is home to nearly
+        <strong class="text-gray-900 dark:text-gray-100">1,037 schools</strong>,
+        <strong class="text-gray-900 dark:text-gray-100">144 colleges</strong>, and
+        <strong class="text-gray-900 dark:text-gray-100"
+          >68 universities and research institutions</strong
+        >.
+      </p>
+      <p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+        <strong class="text-gray-900 dark:text-gray-100"
+          >Cochin University of Science &amp; Technology</strong
+        >
+        (CUSAT), Kalamassery, established in 1971, offers postgraduate programmes in Computer
+        Science, Electronics, Marine Sciences, Ship Technology, Polymer Science, and Rubber
+        Technology.
+        <strong class="text-gray-900 dark:text-gray-100"
+          >Sree Sankaracharya Sanskrit University</strong
+        >, started in 1994, offers advanced courses in Sanskrit, Indian languages, Philosophy, Vedic
+        studies, and classical dance. These institutions, along with numerous engineering and arts
+        colleges, make Kochi a premier educational hub in the state.
+      </p>
+    </div>
+
+    <!-- Site Features -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 flex items-center gap-2">
+        {% lucide "compass", "h-6 w-6 shrink-0 text-theme-600 dark:text-theme-400" %} Explore This
+        Portal
+      </h2>
+      <p class="mt-2 text-gray-600 dark:text-gray-400">
+        Quick links to all sections of this website.
+      </p>
+      <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <a
+          href="/restaurants/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "utensils", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Restaurants</span>
+        </a>
+        <a
+          href="/stores/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "store", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Stores</span>
+        </a>
+        <a
+          href="/services/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "wrench", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Services</span>
+        </a>
+        <a
+          href="/attractions/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "map-pin", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Attractions</span>
+        </a>
+        <a
+          href="/events/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "calendar", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Events</span>
+        </a>
+        <a
+          href="/blog/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "pen-square", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Blog</span>
+        </a>
+        <a
+          href="/faq/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "help-circle", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">FAQ</span>
+        </a>
+        <a
+          href="/phonebook/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "phone", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Phonebook</span>
+        </a>
+        <a
+          href="/bus-timing/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "bus", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Bus Timings</span>
+        </a>
+        <a
+          href="/weather/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "cloud-sun", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Weather</span>
+        </a>
+        <a
+          href="/contact/"
+          class="flex items-center gap-3 rounded-xl bg-gray-50 dark:bg-gray-800/50 p-4 transition hover:bg-theme-50 dark:hover:bg-theme-900/30 hover:text-theme-600 dark:hover:text-theme-400"
+        >
+          {% lucide "mail", "h-5 w-5 shrink-0 text-theme-600 dark:text-theme-400" %}
+          <span class="text-sm font-semibold text-gray-900 dark:text-gray-100">Contact</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Disclaimer -->
+    <div
+      class="mt-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-8 shadow-sm"
+    >
+      <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-center">
+        Please read our
+        <a
+          href="/disclaimer"
+          class="text-theme-600 dark:text-theme-400 hover:underline font-semibold"
+          >Disclaimer</a
+        >
+        for important information about the accuracy and use of the content on this website.
+      </p>
+    </div>
+  </section>
+</main>
