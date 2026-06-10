@@ -9,8 +9,8 @@ services, restaurants, attractions, events, houses of worship, emergency contact
 information for Kochi and the surrounding area. Important notes: - All distances are measured from
 Kochi Town Bus Stand. - Phone numbers listed are local Kerala numbers with STD code 0485 or mobile
 prefixes. - Restaurant opening hours vary by day (weekday/weekend). Check individual pages for full
-schedules. - Attractions marked with a distance are within or near Kochi town limits. - The site is
-published at https://piravom.in. ## Restaurants - [All
+schedules. - Attractions marked with a distance are within or around Kochi town limits. - The site
+is published at https://piravom.in. ## Restaurants - [All
 Restaurants](https://piravom.in/restaurants/): Browse all restaurants in Kochi {% for restaurant in
 collections.restaurants | sortByDistance %}{% if loop.index0 < 10 %} - [{{ restaurant.data.title
 }}](https://piravom.in{{ restaurant.url }}){% if restaurant.data.description %}: {{
@@ -20,7 +20,7 @@ restaurant.data.distanceFromBusStand }} from bus stand{% endif %}{% if restauran
 Cuisine: {{ restaurant.data.cuisine | join(", ") }}{% endif %}{% endif %}{% endfor %} {% if
 collections.restaurants.length > 10 -%} - [View all {{ collections.restaurants.length }}
 restaurants](https://piravom.in/restaurants/) {% endif %} ## Attractions - [All
-Attractions](https://piravom.in/attractions/): Browse all attractions near Kochi {% for attraction
+Attractions](https://piravom.in/attractions/): Browse all attractions around Kochi {% for attraction
 in collections.attractions | sortByDistance %}{% if loop.index0 < 10 %} - [{{ attraction.data.title
 }}](https://piravom.in{{ attraction.url }}){% if attraction.data.description %}: {{
 attraction.data.description }}{% endif %}{% if attraction.data.distanceFromBusStand %} ({{
